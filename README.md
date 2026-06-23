@@ -1,18 +1,61 @@
-## Getting Started
+# Student Management System - Java JDBC MySQL
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A beginner-friendly Java project using JDBC to connect with MySQL and perform basic student operations.
 
-## Folder Structure
+## Features
 
-The workspace contains two folders by default, where:
+- Add student
+- View all students
+- Menu-driven console program
+- MySQL database connection using JDBC
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Technologies Used
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Java
+- MySQL
+- JDBC
+- MySQL Connector/J
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Database Setup
 
-## Dependency Management
+```sql
+CREATE DATABASE student_db;
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+USE student_db;
+
+CREATE TABLE students (
+    id INT PRIMARY KEY,
+    name VARCHAR(50),
+    department VARCHAR(50),
+    marks INT
+);
+````
+
+## Project Files
+
+```text
+DBConnection.java
+Student.java
+StudentDAO.java
+Main.java
+```
+
+## How to Run
+
+1. Create the database and table in MySQL.
+2. Add MySQL Connector/J jar file to the project classpath.
+3. Update MySQL username and password in `DBConnection.java`.
+4. Run `Main.java`.
+
+## Sample Menu
+
+```text
+===== Student Management System =====
+1. Add Student
+2. View All Students
+3. Exit
+```
+
+## Purpose
+
+This project helps beginners understand Java JDBC connection, `PreparedStatement`, DAO pattern, and basic CRUD operations.
